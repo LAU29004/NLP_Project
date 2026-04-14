@@ -1,0 +1,1208 @@
+merchant,category
+Swiggy,Food
+Swiggy Order,Food
+Swiggy India Pvt Ltd,Food
+SWIGGY PAYMENT,Food
+Swiggy Instamart,Food
+swiggy order txn,Food
+Zomato,Food
+Zomato Order,Food
+ZOMATO PAYMENT,Food
+Zomato India Pvt Ltd,Food
+zomato food order,Food
+Zomato Pro,Food
+McDonald's,Food
+McDonalds Payment,Food
+MCDONALDS STORE,Food
+Mc Donalds India,Food
+Domino's Pizza,Food
+Dominos Order,Food
+DOMINOS PIZZA PAYMENT,Food
+Dominos India Pvt Ltd,Food
+Pizza Hut,Food
+Pizza Hut Order,Food
+PIZZA HUT PAYMENT,Food
+Pizza Hut India,Food
+KFC,Food
+KFC Order,Food
+KFC INDIA PAYMENT,Food
+kfc store txn,Food
+Burger King,Food
+Burger King India,Food
+BURGER KING PAYMENT,Food
+burger king order,Food
+Starbucks,Food
+Starbucks Coffee,Food
+STARBUCKS PAYMENT,Food
+Starbucks India,Food
+Dunkin Donuts,Food
+Dunkin India,Food
+DUNKIN PAYMENT,Food
+Subway,Food
+Subway India,Food
+SUBWAY STORE PAYMENT,Food
+subway order txn,Food
+Barbeque Nation,Food
+Barbeque Nation Pvt Ltd,Food
+BARBEQUE NATION PAYMENT,Food
+Cafe Coffee Day,Food
+CCD Payment,Food
+CAFE COFFEE DAY TXN,Food
+cafe coffee day store,Food
+Box8,Food
+Box8 Order,Food
+BOX8 PAYMENT,Food
+Freshmenu,Food
+Freshmenu Order,Food
+FRESHMENU PAYMENT,Food
+EatFit,Food
+EatFit Order,Food
+EATFIT PAYMENT,Food
+Rebel Foods,Food
+Faasos,Food
+Faasos Order,Food
+FAASOS PAYMENT,Food
+Behrouz Biryani,Food
+Behrouz Biryani Order,Food
+BEHROUZ BIRYANI PAYMENT,Food
+Haldirams,Food
+Haldirams Store,Food
+HALDIRAMS PAYMENT,Food
+Big Basket,Food
+BigBasket Order,Food
+BIGBASKET GROCERY,Food
+bigbasket pvt ltd,Food
+Grofers,Food
+Grofers Order,Food
+GROFERS PAYMENT,Food
+Blinkit,Food
+Blinkit Order,Food
+BLINKIT DELIVERY,Food
+blinkit grocery txn,Food
+Dunzo,Food
+Dunzo Daily,Food
+DUNZO GROCERY PAYMENT,Food
+Milkbasket,Food
+Milkbasket Order,Food
+MILKBASKET PAYMENT,Food
+Nature's Basket,Food
+Natures Basket Store,Food
+NATURES BASKET PAYMENT,Food
+Licious,Food
+Licious Order,Food
+LICIOUS PAYMENT,Food
+FreshToHome,Food
+FreshToHome Order,Food
+FRESHTOHOME PAYMENT,Food
+iD Fresh Food,Food
+iD Fresh Payment,Food
+Country Delight,Food
+Country Delight Order,Food
+COUNTRY DELIGHT PAYMENT,Food
+Amul Store,Food
+Amul Dairy Payment,Food
+Mother Dairy,Food
+Mother Dairy Store,Food
+MOTHER DAIRY PAYMENT,Food
+Wow Momo,Food
+Wow Momo Order,Food
+WOW MOMO PAYMENT,Food
+Paradise Biryani,Food
+Paradise Biryani Order,Food
+PARADISE BIRYANI PAYMENT,Food
+Anjappar Restaurant,Food
+Saravana Bhavan,Food
+SARAVANA BHAVAN PAYMENT,Food
+Udipi Restaurant,Food
+Udipi Cafe Payment,Food
+Theobroma,Food
+Theobroma Bakery,Food
+THEOBROMA PAYMENT,Food
+La Folie,Food
+Social Restaurant,Food
+Social Bar and Kitchen,Food
+SOCIAL PAYMENT,Food
+Chaayos,Food
+Chaayos Chai,Food
+CHAAYOS PAYMENT,Food
+Third Wave Coffee,Food
+Third Wave Coffee Roasters,Food
+THIRD WAVE COFFEE PAYMENT,Food
+Blue Tokai Coffee,Food
+Blue Tokai Payment,Food
+BLUE TOKAI ROASTERS,Food
+Chitale Bandhu,Food
+Chitale Dairy,Food
+CHITALE BANDHU PAYMENT,Food
+Monginis,Food
+Monginis Cake Shop,Food
+MONGINIS PAYMENT,Food
+Uber,Travel
+Uber Ride,Travel
+UBER PAYMENT,Travel
+Uber India,Travel
+uber cab txn,Travel
+Uber Auto,Travel
+Ola,Travel
+Ola Ride,Travel
+OLA PAYMENT,Travel
+Ola Cabs India,Travel
+ola cab txn,Travel
+Ola Auto,Travel
+Ola Electric,Travel
+Rapido,Travel
+Rapido Bike,Travel
+RAPIDO PAYMENT,Travel
+rapido ride txn,Travel
+IRCTC,Travel
+IRCTC Ticket,Travel
+IRCTC TXN,Travel
+irctc booking payment,Travel
+IRCTC Rail Connect,Travel
+Indian Railways,Travel
+IndiGo Airlines,Travel
+IndiGo Booking,Travel
+INDIGO PAYMENT,Travel
+indigo airlines txn,Travel
+Air India,Travel
+Air India Booking,Travel
+AIR INDIA PAYMENT,Travel
+SpiceJet,Travel
+SpiceJet Booking,Travel
+SPICEJET PAYMENT,Travel
+GoAir,Travel
+GoAir Booking,Travel
+GOAIR PAYMENT,Travel
+Vistara,Travel
+Vistara Airlines,Travel
+VISTARA PAYMENT,Travel
+AirAsia India,Travel
+AirAsia Booking,Travel
+AIRASIA INDIA PAYMENT,Travel
+MakeMyTrip,Travel
+MakeMyTrip Booking,Travel
+MAKEMYTRIP PAYMENT,Travel
+makemytrip pvt ltd,Travel
+Goibibo,Travel
+Goibibo Booking,Travel
+GOIBIBO PAYMENT,Travel
+Cleartrip,Travel
+Cleartrip Booking,Travel
+CLEARTRIP PAYMENT,Travel
+Yatra,Travel
+Yatra Online,Travel
+YATRA PAYMENT,Travel
+EaseMyTrip,Travel
+EaseMyTrip Booking,Travel
+EASEMYTRIP PAYMENT,Travel
+OYO Rooms,Travel
+OYO Hotels,Travel
+OYO PAYMENT,Travel
+oyo rooms txn,Travel
+Treebo Hotels,Travel
+Treebo Booking,Travel
+TREEBO PAYMENT,Travel
+FabHotels,Travel
+FabHotels Booking,Travel
+FABHOTELS PAYMENT,Travel
+Airbnb,Travel
+Airbnb Booking,Travel
+AIRBNB PAYMENT,Travel
+Booking.com,Travel
+Booking com India,Travel
+BOOKING COM PAYMENT,Travel
+Hotels.com,Travel
+Hotels com Booking,Travel
+HOTELS COM PAYMENT,Travel
+Agoda,Travel
+Agoda Booking,Travel
+AGODA PAYMENT,Travel
+Expedia,Travel
+Expedia Booking,Travel
+EXPEDIA PAYMENT,Travel
+RedBus,Travel
+RedBus Booking,Travel
+REDBUS PAYMENT,Travel
+redbus ticket txn,Travel
+AbhiBus,Travel
+AbhiBus Booking,Travel
+ABHIBUS PAYMENT,Travel
+Ola Bus,Travel
+Ola Bus Booking,Travel
+OLA BUS PAYMENT,Travel
+Uber Eats Travel,Travel
+Porter,Travel
+Porter Logistics,Travel
+PORTER PAYMENT,Travel
+Bounce,Travel
+Bounce Scooter,Travel
+BOUNCE PAYMENT,Travel
+Yulu,Travel
+Yulu Bike,Travel
+YULU PAYMENT,Travel
+BluSmart,Travel
+BluSmart Ride,Travel
+BLUSMART PAYMENT,Travel
+Meru Cabs,Travel
+Meru Cab Payment,Travel
+MERU CABS TXN,Travel
+Amazon,Shopping
+Amazon Order,Shopping
+AMAZON PAYMENT,Shopping
+Amazon India,Shopping
+AMZN PAYMENT,Shopping
+amazon purchase txn,Shopping
+Amazon Prime Shopping,Shopping
+Flipkart,Shopping
+Flipkart Order,Shopping
+FLIPKART PAYMENT,Shopping
+Flipkart India,Shopping
+flipkart purchase txn,Shopping
+Myntra,Shopping
+Myntra Order,Shopping
+MYNTRA PAYMENT,Shopping
+myntra fashion txn,Shopping
+Ajio,Shopping
+Ajio Order,Shopping
+AJIO PAYMENT,Shopping
+ajio fashion store,Shopping
+Nykaa,Shopping
+Nykaa Order,Shopping
+NYKAA PAYMENT,Shopping
+Nykaa Fashion,Shopping
+Meesho,Shopping
+Meesho Order,Shopping
+MEESHO PAYMENT,Shopping
+meesho store txn,Shopping
+Snapdeal,Shopping
+Snapdeal Order,Shopping
+SNAPDEAL PAYMENT,Shopping
+Tata CLiQ,Shopping
+Tata Cliq Order,Shopping
+TATA CLIQ PAYMENT,Shopping
+Croma,Shopping
+Croma Store,Shopping
+CROMA ELECTRONICS PAYMENT,Shopping
+croma store txn,Shopping
+Reliance Digital,Shopping
+Reliance Digital Store,Shopping
+RELIANCE DIGITAL PAYMENT,Shopping
+Vijay Sales,Shopping
+Vijay Sales Store,Shopping
+VIJAY SALES PAYMENT,Shopping
+Decathlon,Shopping
+Decathlon Store,Shopping
+DECATHLON PAYMENT,Shopping
+decathlon sports store,Shopping
+H&M,Shopping
+H and M Store,Shopping
+HM FASHION PAYMENT,Shopping
+Zara,Shopping
+Zara Store,Shopping
+ZARA PAYMENT,Shopping
+Westside,Shopping
+Westside Store,Shopping
+WESTSIDE PAYMENT,Shopping
+Pantaloons,Shopping
+Pantaloons Store,Shopping
+PANTALOONS PAYMENT,Shopping
+Lifestyle Store,Shopping
+Lifestyle Fashion,Shopping
+LIFESTYLE PAYMENT,Shopping
+Max Fashion,Shopping
+Max Fashion Store,Shopping
+MAX FASHION PAYMENT,Shopping
+Shoppers Stop,Shopping
+Shoppers Stop Store,Shopping
+SHOPPERS STOP PAYMENT,Shopping
+FBB Fashion,Shopping
+FBB Store,Shopping
+FBB PAYMENT,Shopping
+Allen Solly,Shopping
+Allen Solly Store,Shopping
+ALLEN SOLLY PAYMENT,Shopping
+Van Heusen,Shopping
+Van Heusen Store,Shopping
+VAN HEUSEN PAYMENT,Shopping
+Peter England,Shopping
+Peter England Store,Shopping
+PETER ENGLAND PAYMENT,Shopping
+Louis Philippe,Shopping
+Louis Philippe Store,Shopping
+LOUIS PHILIPPE PAYMENT,Shopping
+United Colors of Benetton,Shopping
+UCB Store,Shopping
+UCB PAYMENT,Shopping
+Levi's,Shopping
+Levis Store,Shopping
+LEVIS JEANS PAYMENT,Shopping
+Nike,Shopping
+Nike Store,Shopping
+NIKE PAYMENT,Shopping
+Adidas,Shopping
+Adidas Store,Shopping
+ADIDAS PAYMENT,Shopping
+Puma,Shopping
+Puma Store,Shopping
+PUMA PAYMENT,Shopping
+Reebok,Shopping
+Reebok Store,Shopping
+REEBOK PAYMENT,Shopping
+FirstCry,Shopping
+FirstCry Order,Shopping
+FIRSTCRY PAYMENT,Shopping
+BabyChakra Store,Shopping
+BabyChakra Payment,Shopping
+BABYCHAKRA ORDER,Shopping
+Boat Store,Shopping
+boAt Lifestyle,Shopping
+BOAT PAYMENT,Shopping
+Noise Smartwatch,Shopping
+Noise Store,Shopping
+NOISE PAYMENT,Shopping
+Heads Up For Tails,Shopping
+HUFT Store,Shopping
+HEADS UP FOR TAILS PAYMENT,Shopping
+Electricity Bill,Bills
+Electricity Board Payment,Bills
+ELECTRICITY PAYMENT,Bills
+State Electricity Board,Bills
+MSEDCL Payment,Bills
+BSES Electricity,Bills
+BSES PAYMENT,Bills
+Tata Power,Bills
+Tata Power Payment,Bills
+TATA POWER BILL,Bills
+Adani Electricity,Bills
+Adani Electricity Payment,Bills
+ADANI ELECTRICITY BILL,Bills
+Torrent Power,Bills
+Torrent Power Payment,Bills
+TORRENT POWER BILL,Bills
+BESCOM Payment,Bills
+BESCOM Electricity,Bills
+BESCOM BILL PAYMENT,Bills
+KSEB Payment,Bills
+KSEB Bill,Bills
+KSEB ELECTRICITY,Bills
+Water Bill,Bills
+Water Board Payment,Bills
+WATER BILL PAYMENT,Bills
+Municipal Water,Bills
+Municipal Corporation Water,Bills
+MUNICIPAL WATER BILL,Bills
+Gas Bill,Bills
+Indane Gas,Bills
+INDANE GAS PAYMENT,Bills
+HP Gas,Bills
+HP Gas Booking,Bills
+HP GAS PAYMENT,Bills
+Bharat Gas,Bills
+Bharat Gas Payment,Bills
+BHARAT GAS BOOKING,Bills
+Piped Gas Bill,Bills
+Mahanagar Gas,Bills
+MAHANAGAR GAS PAYMENT,Bills
+MGL Bill,Bills
+MGL Payment,Bills
+IGL Gas Payment,Bills
+IGL Bill,Bills
+INDRAPRASTHA GAS PAYMENT,Bills
+Jio Recharge,Bills
+Jio Bill,Bills
+JIO PAYMENT,Bills
+Jio Fiber,Bills
+Jio Broadband Payment,Bills
+JIO FIBER BILL,Bills
+Airtel Recharge,Bills
+Airtel Bill,Bills
+AIRTEL PAYMENT,Bills
+Airtel Broadband,Bills
+Airtel Fiber Payment,Bills
+AIRTEL BROADBAND BILL,Bills
+Vi Recharge,Bills
+Vi Payment,Bills
+VI MOBILE BILL,Bills
+BSNL Recharge,Bills
+BSNL Bill,Bills
+BSNL PAYMENT,Bills
+ACT Fibernet,Bills
+ACT Broadband,Bills
+ACT FIBERNET PAYMENT,Bills
+Hathway Broadband,Bills
+Hathway Payment,Bills
+HATHWAY BROADBAND BILL,Bills
+You Broadband,Bills
+You Broadband Payment,Bills
+YOU BROADBAND BILL,Bills
+Dish TV Recharge,Bills
+Dish TV Payment,Bills
+DISH TV BILL,Bills
+Tata Sky Recharge,Bills
+Tata Sky Payment,Bills
+TATA SKY BILL,Bills
+Airtel DTH,Bills
+Airtel DTH Payment,Bills
+AIRTEL DTH BILL,Bills
+Sun Direct Recharge,Bills
+Sun Direct Payment,Bills
+SUN DIRECT DTH BILL,Bills
+D2H Recharge,Bills
+Videocon D2H,Bills
+VIDEOCON D2H PAYMENT,Bills
+Society Maintenance,Bills
+Apartment Maintenance,Bills
+HOUSING SOCIETY MAINTENANCE,Bills
+Rent Payment,Bills
+House Rent,Bills
+RENT PAYMENT TXN,Bills
+Property Tax,Bills
+Municipal Property Tax,Bills
+PROPERTY TAX PAYMENT,Bills
+Netflix,Entertainment
+Netflix Subscription,Entertainment
+NETFLIX PAYMENT,Entertainment
+netflix india pvt ltd,Entertainment
+Netflix Premium,Entertainment
+Amazon Prime,Entertainment
+Amazon Prime Video,Entertainment
+AMAZON PRIME PAYMENT,Entertainment
+amazon prime subscription,Entertainment
+Disney Hotstar,Entertainment
+Disney Plus Hotstar,Entertainment
+DISNEY HOTSTAR PAYMENT,Entertainment
+hotstar subscription txn,Entertainment
+Hotstar Premium,Entertainment
+Spotify,Entertainment
+Spotify Premium,Entertainment
+SPOTIFY PAYMENT,Entertainment
+spotify india subscription,Entertainment
+Spotify Music,Entertainment
+YouTube Premium,Entertainment
+YouTube Music,Entertainment
+YOUTUBE PREMIUM PAYMENT,Entertainment
+Google Play Movies,Entertainment
+Apple Music,Entertainment
+Apple Music Subscription,Entertainment
+APPLE MUSIC PAYMENT,Entertainment
+JioSaavn,Entertainment
+JioSaavn Pro,Entertainment
+JIOSAAVN PAYMENT,Entertainment
+Gaana Plus,Entertainment
+Gaana Subscription,Entertainment
+GAANA PAYMENT,Entertainment
+Wynk Music,Entertainment
+Wynk Subscription,Entertainment
+WYNK MUSIC PAYMENT,Entertainment
+SonyLIV,Entertainment
+SonyLIV Premium,Entertainment
+SONYLIV PAYMENT,Entertainment
+ZEE5,Entertainment
+ZEE5 Premium,Entertainment
+ZEE5 PAYMENT,Entertainment
+Alt Balaji,Entertainment
+AltBalaji Subscription,Entertainment
+ALTBALAJI PAYMENT,Entertainment
+Voot Select,Entertainment
+Voot Subscription,Entertainment
+VOOT PAYMENT,Entertainment
+MX Player Pro,Entertainment
+MX Player Subscription,Entertainment
+MX PLAYER PAYMENT,Entertainment
+Eros Now,Entertainment
+ErosNow Subscription,Entertainment
+EROSNOW PAYMENT,Entertainment
+Lionsgate Play,Entertainment
+Lionsgate Subscription,Entertainment
+LIONSGATE PLAY PAYMENT,Entertainment
+BookMyShow,Entertainment
+BookMyShow Ticket,Entertainment
+BOOKMYSHOW PAYMENT,Entertainment
+bookmyshow movie txn,Entertainment
+PVR Cinemas,Entertainment
+PVR Ticket,Entertainment
+PVR CINEMAS PAYMENT,Entertainment
+INOX Cinemas,Entertainment
+INOX Ticket,Entertainment
+INOX PAYMENT,Entertainment
+Carnival Cinemas,Entertainment
+Carnival Cinemas Ticket,Entertainment
+CARNIVAL CINEMAS PAYMENT,Entertainment
+Cinepolis,Entertainment
+Cinepolis Ticket,Entertainment
+CINEPOLIS PAYMENT,Entertainment
+Steam Games,Entertainment
+Steam Purchase,Entertainment
+STEAM PAYMENT,Entertainment
+PlayStation Network,Entertainment
+PSN Subscription,Entertainment
+PLAYSTATION PAYMENT,Entertainment
+Xbox Game Pass,Entertainment
+Xbox Payment,Entertainment
+XBOX GAME PASS PAYMENT,Entertainment
+Kindle Unlimited,Entertainment
+Kindle Book Purchase,Entertainment
+KINDLE PAYMENT,Entertainment
+Audible,Entertainment
+Audible Subscription,Entertainment
+AUDIBLE PAYMENT,Entertainment
+Coursera,Entertainment
+Udemy Course,Entertainment
+UDEMY PAYMENT,Entertainment
+Apollo Pharmacy,Health
+Apollo Pharmacy Order,Health
+APOLLO PHARMACY PAYMENT,Health
+apollo pharmacy txn,Health
+Apollo 24/7,Health
+Apollo 247 Order,Health
+APOLLO 247 PAYMENT,Health
+Medplus,Health
+Medplus Pharmacy,Health
+MEDPLUS PAYMENT,Health
+Netmeds,Health
+Netmeds Order,Health
+NETMEDS PAYMENT,Health
+netmeds pharmacy txn,Health
+PharmEasy,Health
+PharmEasy Order,Health
+PHARMEASY PAYMENT,Health
+1mg,Health
+1mg Order,Health
+1MG PAYMENT,Health
+1mg Tata Health,Health
+Tata 1mg,Health
+TATA 1MG PAYMENT,Health
+Practo,Health
+Practo Consultation,Health
+PRACTO PAYMENT,Health
+practo health txn,Health
+Practo Care,Health
+Mfine,Health
+Mfine Consultation,Health
+MFINE PAYMENT,Health
+Lybrate,Health
+Lybrate Consultation,Health
+LYBRATE PAYMENT,Health
+Portea Medical,Health
+Portea Home Care,Health
+PORTEA PAYMENT,Health
+Max Hospital,Health
+Max Healthcare,Health
+MAX HOSPITAL PAYMENT,Health
+Fortis Hospital,Health
+Fortis Healthcare,Health
+FORTIS HOSPITAL PAYMENT,Health
+Apollo Hospital,Health
+Apollo Hospitals,Health
+APOLLO HOSPITAL PAYMENT,Health
+AIIMS Payment,Health
+AIIMS Hospital,Health
+Manipal Hospital,Health
+Manipal Healthcare,Health
+MANIPAL HOSPITAL PAYMENT,Health
+Narayana Health,Health
+Narayana Hospital,Health
+NARAYANA HEALTH PAYMENT,Health
+Aster Hospital,Health
+Aster DM Healthcare,Health
+ASTER HOSPITAL PAYMENT,Health
+Columbia Asia Hospital,Health
+Columbia Asia Payment,Health
+COLUMBIA ASIA PAYMENT,Health
+Rainbow Hospital,Health
+Rainbow Children's Hospital,Health
+RAINBOW HOSPITAL PAYMENT,Health
+Medanta Hospital,Health
+Medanta Payment,Health
+MEDANTA HOSPITAL PAYMENT,Health
+Dr Lal PathLabs,Health
+Dr Lal Labs Payment,Health
+DR LAL PATHLABS PAYMENT,Health
+SRL Diagnostics,Health
+SRL Diagnostics Payment,Health
+SRL DIAGNOSTICS PAYMENT,Health
+Thyrocare,Health
+Thyrocare Labs,Health
+THYROCARE PAYMENT,Health
+Healthians,Health
+Healthians Diagnostics,Health
+HEALTHIANS PAYMENT,Health
+Cult.fit,Health
+Cult Fit Membership,Health
+CULT FIT PAYMENT,Health
+cult fit gym txn,Health
+Curefit,Health
+Curefit Payment,Health
+CUREFIT MEMBERSHIP,Health
+Fitterfly,Health
+Fitterfly Health,Health
+FITTERFLY PAYMENT,Health
+DocsApp,Health
+DocsApp Consultation,Health
+DOCSAPP PAYMENT,Health
+Medlife,Health
+Medlife Order,Health
+MEDLIFE PAYMENT,Health
+Urban Company,Services
+Urban Company Booking,Services
+URBAN COMPANY PAYMENT,Services
+urban company pvt ltd,Services
+UrbanClap,Services
+UrbanClap Booking,Services
+URBANCLAP PAYMENT,Services
+Housejoy,Services
+Housejoy Booking,Services
+HOUSEJOY PAYMENT,Services
+Mr. Right,Services
+MrRight Booking,Services
+MR RIGHT PAYMENT,Services
+QuikrServices,Services
+QuikrServices Booking,Services
+QUIKR SERVICES PAYMENT,Services
+Laundry Express,Services
+Laundry Service Payment,Services
+LAUNDRY EXPRESS PAYMENT,Services
+UClean,Services
+UClean Laundry,Services
+UCLEAN PAYMENT,Services
+Dhobi Wala,Services
+DhobiWala Payment,Services
+DHOBI WALA PAYMENT,Services
+Washio Laundry,Services
+Washio Payment,Services
+WASHIO PAYMENT,Services
+Spin and Dry,Services
+Spin Dry Laundry,Services
+SPIN AND DRY PAYMENT,Services
+Anytime Fitness,Services
+Anytime Fitness Membership,Services
+ANYTIME FITNESS PAYMENT,Services
+Gold's Gym,Services
+Golds Gym Membership,Services
+GOLDS GYM PAYMENT,Services
+Talwalkars Gym,Services
+Talwalkars Fitness,Services
+TALWALKARS PAYMENT,Services
+Snap Fitness,Services
+Snap Fitness Membership,Services
+SNAP FITNESS PAYMENT,Services
+FITPASS,Services
+Fitpass Membership,Services
+FITPASS PAYMENT,Services
+Cure Fit Studio,Services
+NoBroker,Services
+NoBroker Rental,Services
+NOBROKER PAYMENT,Services
+NoBroker Service,Services
+Sulekha Services,Services
+Sulekha Booking,Services
+SULEKHA PAYMENT,Services
+Housing.com Services,Services
+Housing Services,Services
+HOUSING COM PAYMENT,Services
+99acres Services,Services
+99acres Listing,Services
+99ACRES PAYMENT,Services
+Magicbricks Services,Services
+Magicbricks Listing,Services
+MAGICBRICKS PAYMENT,Services
+Ola Money Postpaid,Services
+Simpl,Services
+Simpl Payment,Services
+SIMPL PAYMENT,Services
+LazyPay,Services
+LazyPay Repayment,Services
+LAZYPAY PAYMENT,Services
+Vedantu,Services
+Vedantu Course,Services
+VEDANTU PAYMENT,Services
+Unacademy,Services
+Unacademy Subscription,Services
+UNACADEMY PAYMENT,Services
+BYJU'S,Services
+BYJUS Subscription,Services
+BYJUS PAYMENT,Services
+WhiteHat Jr,Services
+WhiteHat Jr Payment,Services
+WHITEHAT JR PAYMENT,Services
+UpGrad,Services
+UpGrad Course,Services
+UPGRAD PAYMENT,Services
+Great Learning,Services
+Great Learning Course,Services
+GREAT LEARNING PAYMENT,Services
+Skillshare,Services
+Skillshare Subscription,Services
+SKILLSHARE PAYMENT,Services
+LinkedIn Learning,Services
+LinkedIn Premium,Services
+LINKEDIN PREMIUM PAYMENT,Services
+Chegg,Services
+Chegg Study,Services
+CHEGG PAYMENT,Services
+Zerodha,Finance
+Zerodha Trading,Finance
+ZERODHA PAYMENT,Finance
+zerodha pvt ltd txn,Finance
+Zerodha Coin,Finance
+Groww,Finance
+Groww Investment,Finance
+GROWW PAYMENT,Finance
+groww mutual fund,Finance
+ET Money,Finance
+ET Money Investment,Finance
+ET MONEY PAYMENT,Finance
+Upstox,Finance
+Upstox Trading,Finance
+UPSTOX PAYMENT,Finance
+upstox securities txn,Finance
+Angel Broking,Finance
+Angel One,Finance
+ANGEL ONE PAYMENT,Finance
+HDFC Securities,Finance
+HDFC Securities Trading,Finance
+HDFC SECURITIES PAYMENT,Finance
+ICICI Direct,Finance
+ICICI Direct Trading,Finance
+ICICI DIRECT PAYMENT,Finance
+Kotak Securities,Finance
+Kotak Securities Trading,Finance
+KOTAK SECURITIES PAYMENT,Finance
+SBI Securities,Finance
+SBI Securities Trading,Finance
+SBI SECURITIES PAYMENT,Finance
+5paisa,Finance
+5paisa Trading,Finance
+5PAISA PAYMENT,Finance
+Sharekhan,Finance
+Sharekhan Trading,Finance
+SHAREKHAN PAYMENT,Finance
+Motilal Oswal,Finance
+Motilal Oswal Trading,Finance
+MOTILAL OSWAL PAYMENT,Finance
+Paytm Money,Finance
+Paytm Money Investment,Finance
+PAYTM MONEY PAYMENT,Finance
+Kuvera,Finance
+Kuvera Investment,Finance
+KUVERA PAYMENT,Finance
+INDmoney,Finance
+INDmoney Investment,Finance
+INDMONEY PAYMENT,Finance
+Fisdom,Finance
+Fisdom Investment,Finance
+FISDOM PAYMENT,Finance
+HDFC Bank Fee,Finance
+HDFC Bank Charges,Finance
+HDFC BANK ANNUAL FEE,Finance
+ICICI Bank Fee,Finance
+ICICI Bank Charges,Finance
+ICICI BANK ANNUAL FEE,Finance
+SBI Bank Fee,Finance
+SBI Bank Charges,Finance
+SBI BANK FEE PAYMENT,Finance
+Axis Bank Fee,Finance
+Axis Bank Charges,Finance
+AXIS BANK ANNUAL FEE,Finance
+Kotak Bank Fee,Finance
+Kotak Mahindra Bank Charges,Finance
+KOTAK BANK FEE,Finance
+Yes Bank Fee,Finance
+Yes Bank Charges,Finance
+YES BANK FEE PAYMENT,Finance
+IndusInd Bank Fee,Finance
+IndusInd Bank Charges,Finance
+INDUSIND BANK ANNUAL FEE,Finance
+Credit Card Bill,Finance
+Credit Card Payment,Finance
+CREDIT CARD BILL PAYMENT,Finance
+Loan EMI,Finance
+Home Loan EMI,Finance
+HOME LOAN EMI PAYMENT,Finance
+Car Loan EMI,Finance
+Car Loan Payment,Finance
+CAR LOAN EMI,Finance
+Personal Loan EMI,Finance
+Personal Loan Payment,Finance
+PERSONAL LOAN EMI PAYMENT,Finance
+LIC Premium,Finance
+LIC Policy Payment,Finance
+LIC PREMIUM PAYMENT,Finance
+Max Life Insurance,Finance
+Max Life Premium,Finance
+MAX LIFE INSURANCE PAYMENT,Finance
+HDFC Life Insurance,Finance
+HDFC Life Premium,Finance
+HDFC LIFE INSURANCE PAYMENT,Finance
+Bajaj Allianz,Finance
+Bajaj Allianz Insurance,Finance
+BAJAJ ALLIANZ PAYMENT,Finance
+Star Health Insurance,Finance
+Star Health Premium,Finance
+STAR HEALTH INSURANCE PAYMENT,Finance
+New India Insurance,Finance
+New India Assurance,Finance
+NEW INDIA INSURANCE PAYMENT,Finance
+NEFT Transfer Fee,Finance
+IMPS Fee,Finance
+BANK TRANSFER FEE,Finance
+Mutual Fund SIP,Finance
+SIP Investment,Finance
+MUTUAL FUND SIP PAYMENT,Finance
+PPF Contribution,Finance
+PPF Deposit,Finance
+PPF CONTRIBUTION TXN,Finance
+NPS Contribution,Finance
+NPS Deposit,Finance
+NPS CONTRIBUTION PAYMENT,Finance
+Swiggy Genie,Food
+Swiggy Bundl Technologies,Food
+SWIGGY INSTAMART TXN,Food
+Zomato Hyperpure,Food
+ZOMATO PRO PAYMENT,Food
+McDonald's Drive Thru,Food
+MCDONALDS DELIVERY,Food
+Dominos Pizza Delivery,Food
+PIZZA HUT DELIVERY,Food
+KFC Delivery,Food
+BURGER KING DRIVE THRU,Food
+Starbucks Reserve,Food
+DUNKIN DONUTS PAYMENT,Food
+Subway Delivery,Food
+BARBEQUE NATION BOOKING,Food
+CCD Cafe Payment,Food
+BOX8 DELIVERY,Food
+FRESHMENU ORDER TXN,Food
+EatFit Order Txn,Food
+REBEL FOODS PAYMENT,Food
+Faasos Delivery,Food
+BEHROUZ BIRYANI DELIVERY,Food
+Haldirams Restaurant,Food
+BIGBASKET EXPRESS,Food
+Grofers Quick,Food
+BLINKIT QUICK GROCERY,Food
+Dunzo Quick Commerce,Food
+MILKBASKET MORNING DELIVERY,Food
+Natures Basket Online,Food
+LICIOUS FRESH MEAT,Food
+FreshToHome Delivery,Food
+ID Fresh Food Order,Food
+COUNTRY DELIGHT MILK,Food
+Amul Parlour,Food
+MOTHER DAIRY BOOTH,Food
+Wow Momo Delivery,Food
+PARADISE BIRYANI DELIVERY,Food
+Anjappar Delivery,Food
+SARAVANA BHAVAN DELIVERY,Food
+Udipi Lunch Box,Food
+THEOBROMA CAKE ORDER,Food
+Social Brewpub,Food
+CHAAYOS CHAI ORDER,Food
+Third Wave Roasters,Food
+BLUE TOKAI BEANS,Food
+Chitale Sweets,Food
+MONGINIS CAKE DELIVERY,Food
+Swiggy Super,Food
+ZOMATO GOLD PAYMENT,Food
+Ola Ride Sharing,Travel
+OLA OUTSTATION,Travel
+Rapido Captain,Travel
+IRCTC Tourist Train,Travel
+Indian Railways Tatkal,Travel
+INDIGO EXPRESS BOOKING,Travel
+Air India Express,Travel
+AIR INDIA CARGO,Travel
+SpiceJet Cargo,Travel
+GOAIR BOOKING TXN,Travel
+Vistara Business,Travel
+AIRASIA EXPRESS,Travel
+MakeMyTrip Holiday,Travel
+GOIBIBO HOTEL BOOKING,Travel
+Cleartrip Holiday,Travel
+YATRA HOLIDAY PACKAGE,Travel
+EaseMyTrip Flight,Travel
+OYO Life,Travel
+TREEBO HOTEL TXN,Travel
+FabHotels Booking Txn,Travel
+Airbnb Experience,Travel
+BOOKING COM HOTEL,Travel
+Hotels com India,Travel
+AGODA HOTEL BOOKING,Travel
+Expedia Hotel,Travel
+REDBUS AC SLEEPER,Travel
+AbhiBus Premium,Travel
+ABHIBUS BOOKING TXN,Travel
+Ola Bus Premium,Travel
+PORTER MINI TRUCK,Travel
+Bounce Electric,Travel
+YULU MIRACLE,Travel
+BluSmart EV,Travel
+MERU EXECUTIVE CAB,Travel
+Uber Premier,Travel
+UBER XL BOOKING,Travel
+Ola Prime,Travel
+OLA PRIME PLAY,Travel
+Rapido Auto,Travel
+IRCTC PREMIUM TATKAL,Travel
+Amazon Subscribe Save,Shopping
+AMAZON FRESH ORDER,Shopping
+Amazon Pantry,Shopping
+FLIPKART GROCERY,Shopping
+Flipkart SuperCoins,Shopping
+MYNTRA END OF REASON SALE,Shopping
+Ajio Luxe,Shopping
+AJIO BRAND STORE,Shopping
+Nykaa Luxe,Shopping
+NYKAA MAN ORDER,Shopping
+Meesho Supplier,Shopping
+SNAPDEAL UNBOX PAYMENT,Shopping
+Tata CLiQ Luxury,Shopping
+CROMA ONLINE STORE,Shopping
+Croma EMI,Shopping
+RELIANCE DIGITAL STORE,Shopping
+Vijay Sales Online,Shopping
+DECATHLON SPORTS,Shopping
+Decathlon Online,Shopping
+HM INDIA STORE,Shopping
+Zara Online,Shopping
+WESTSIDE TRENT,Shopping
+Pantaloons Fashion,Shopping
+LIFESTYLE STORES,Shopping
+Max Style,Shopping
+SHOPPERS STOP ONLINE,Shopping
+FBB Future Lifestyle,Shopping
+ALLEN SOLLY STORE,Shopping
+Van Heusen Premium,Shopping
+PETER ENGLAND SLIM FIT,Shopping
+UCB FASHION STORE,Shopping
+Levis Premium,Shopping
+NIKE SPORTSWEAR,Shopping
+Adidas Originals,Shopping
+PUMA SPORTSTYLE,Shopping
+Reebok Crossfit,Shopping
+FIRSTCRY BABY STORE,Shopping
+BabyChakra Essentials,Shopping
+BOAT ROCKERZ,Shopping
+Noise ColorFit,Shopping
+HEADS UP FOR TAILS STORE,Shopping
+Chroma Electronics,Shopping
+SAMSUNG STORE PAYMENT,Shopping
+Apple Store,Shopping
+APPLE STORE INDIA,Shopping
+Mi Store,Shopping
+MI STORE PAYMENT,Shopping
+OnePlus Store,Shopping
+ONEPLUS INDIA PAYMENT,Shopping
+Mamaearth Store,Shopping
+MAMAEARTH PAYMENT,Shopping
+Plum Goodness,Shopping
+PLUM STORE PAYMENT,Shopping
+Minimalist Skincare,Shopping
+MINIMALIST PAYMENT,Shopping
+WOW Skin Science,Shopping
+WOW SKIN PAYMENT,Shopping
+Electricity Bill MSEDCL,Bills
+BEST Electricity Mumbai,Bills
+BWSSB Water Bill,Bills
+BWSSB PAYMENT,Bills
+HMWSSB Water,Bills
+HMWSSB BILL PAYMENT,Bills
+CMWSSB Water Bill,Bills
+CMWSSB PAYMENT,Bills
+Piped Natural Gas,Bills
+PNG BILL PAYMENT,Bills
+Indraprastha Gas,Bills
+MGL CNG Payment,Bills
+MAHANAGAR GAS CNG,Bills
+Jio Postpaid,Bills
+JIO POSTPAID BILL,Bills
+Airtel Postpaid,Bills
+AIRTEL POSTPAID BILL,Bills
+Vi Postpaid,Bills
+VI POSTPAID PAYMENT,Bills
+BSNL Broadband,Bills
+BSNL LANDLINE BILL,Bills
+ACT Fibernet Plus,Bills
+HATHWAY CABLE BILL,Bills
+You Broadband Plus,Bills
+Tata Play Recharge,Bills
+TATA PLAY DTH BILL,Bills
+Airtel Xstream Recharge,Bills
+SUN NXT DTH,Bills
+D2H Premium,Bills
+Society Amenities,Bills
+APARTMENT AMENITIES BILL,Bills
+Commercial Rent,Bills
+OFFICE RENT PAYMENT,Bills
+Vehicle Insurance Premium,Bills
+VEHICLE INSURANCE BILL,Bills
+Home Insurance Premium,Bills
+HOME INSURANCE PAYMENT,Bills
+Annual Maintenance Charge,Bills
+AMC PAYMENT,Bills
+Netflix Annual Plan,Entertainment
+NETFLIX MOBILE PLAN,Entertainment
+Amazon Prime Annual,Entertainment
+HOTSTAR SUPER PAYMENT,Entertainment
+Disney Plus Annual,Entertainment
+SPOTIFY MINI PLAN,Entertainment
+YouTube Premium Family,Entertainment
+GOOGLE ONE SUBSCRIPTION,Entertainment
+Apple TV Plus,Entertainment
+APPLE TV PAYMENT,Entertainment
+JioCinema Premium,Entertainment
+JIOCINEMA PAYMENT,Entertainment
+Voot Kids,Entertainment
+VOOT KIDS PAYMENT,Entertainment
+SonyLIV Sports,Entertainment
+SONYLIV SUPER PAYMENT,Entertainment
+ZEE5 Club,Entertainment
+ZEE5 CLUB PAYMENT,Entertainment
+BookMyShow Stream,Entertainment
+BOOKMYSHOW STREAM PAYMENT,Entertainment
+PVR Director Cut,Entertainment
+INOX MEGAPLEX,Entertainment
+Cinepolis VIP,Entertainment
+CINEPOLIS JUNIOR,Entertainment
+Steam Wallet,Entertainment
+STEAM WALLET PAYMENT,Entertainment
+PlayStation Plus,Entertainment
+PLAYSTATION PLUS PAYMENT,Entertainment
+Nintendo Switch Online,Entertainment
+NINTENDO PAYMENT,Entertainment
+EA Play,Entertainment
+EA PLAY PAYMENT,Entertainment
+Gameloft Game,Entertainment
+GAMELOFT PAYMENT,Entertainment
+MPL Games,Entertainment
+MPL PAYMENT,Entertainment
+Dream11,Entertainment
+DREAM11 PAYMENT,Entertainment
+Mobile Premier League,Entertainment
+FANTASY GAMING PAYMENT,Entertainment
+Ludo King Premium,Entertainment
+LUDO KING PAYMENT,Entertainment
+Apollo Pharmacy Online,Health
+APOLLO HEALTH PAYMENT,Health
+Apollo Diet Plan,Health
+NETMEDS QUICK,Health
+PharmEasy Quick,Health
+PHARMEASY QUICK PAYMENT,Health
+1mg Doctor Consult,Health
+TATA 1MG CONSULT,Health
+Practo Prime,Health
+PRACTO SURGERY PAYMENT,Health
+Mfine Doctor,Health
+LYBRATE DOCTOR PAYMENT,Health
+Portea Nursing,Health
+PORTEA HOME VISIT,Health
+Max Super Speciality,Health
+FORTIS EMERGENCY,Health
+Apollo Spectra,Health
+AIIMS OPD PAYMENT,Health
+Manipal Fertility,Health
+NARAYANA CARDIAC CARE,Health
+Aster Pharmacy,Health
+ASTER PRIME PAYMENT,Health
+Columbia Asia ICU,Health
+RAINBOW CHILDCARE,Health
+Medanta Orthopaedics,Health
+DR LAL COLLECTION CENTRE,Health
+SRL Lab Test,Health
+THYROCARE WELLNESS PACKAGE,Health
+Healthians Full Body,Health
+CULT FIT YOGA,Health
+Curefit Diet,Health
+FITTERFLY DIABETES CARE,Health
+DocsApp Medicine Consult,Health
+DOCSAPP QUICK CONSULT,Health
+HealthifyMe,Health
+HEALTHIFYME PAYMENT,Health
+StepSetGo,Health
+STEPSETGO PREMIUM,Health
+Urban Company Salon,Services
+URBAN COMPANY BEAUTY,Services
+Urban Company Massage,Services
+HOUSEJOY CLEANING,Services
+MrRight AC Service,Services
+MR RIGHT REPAIR,Services
+Quikr NXT Service,Services
+LAUNDRY EXPRESS PICKUP,Services
+UClean Premium,Services
+UCLEAN STORE TXN,Services
+DhobiWala Monthly,Services
+WASHIO MONTHLY PLAN,Services
+Spin Dry Monthly,Services
+ANYTIME FITNESS MONTHLY,Services
+Gold's Gym Annual,Services
+TALWALKARS MONTHLY,Services
+Snap Fitness Annual,Services
+FITPASS YEARLY,Services
+FITPASS Gym Pass,Services
+NoBroker Rental Agreement,Services
+NOBROKER RENTAL TXN,Services
+Sulekha Packers,Services
+SULEKHA MOVERS PAYMENT,Services
+Housing.com Agent,Services
+MAGICBRICKS AGENT FEE,Services
+99acres Premium,Services
+VEDANTU LIVE CLASSES,Services
+Unacademy Plus,Services
+BYJUS TUITION,Services
+WhiteHat Jr Coding,Services
+UPGRAD EXECUTIVE PROGRAM,Services
+Great Learning PGP,Services
+SKILLSHARE ANNUAL,Services
+LinkedIn Learning Monthly,Services
+CHEGG TUTORS PAYMENT,Services
+Zerodha Brokerage,Finance
+ZERODHA AMC FEE,Finance
+Zerodha IPO Payment,Finance
+GROWW SIP,Finance
+Groww Gold,Finance
+ET MONEY SIP,Finance
+Upstox Pro,Finance
+UPSTOX AMC,Finance
+Angel One Brokerage,Finance
+ANGEL BROKING TXN,Finance
+HDFC Sec Advisory,Finance
+ICICI DIRECT BROKERAGE,Finance
+Kotak Securities AMC,Finance
+SBI SMART SIP,Finance
+5paisa Monthly,Finance
+SHAREKHAN BROKERAGE,Finance
+Motilal Oswal PMS,Finance
+MOTILAL OSWAL AMC,Finance
+Paytm Money Mutual Fund,Finance
+KUVERA DIRECT MF,Finance
+INDmoney US Stocks,Finance
+FISDOM SIP,Finance
+HDFC Bank Processing Fee,Finance
+ICICI Bank Service Charge,Finance
+SBI ATM Fee,Finance
+AXIS BANK PROCESSING FEE,Finance
+Kotak 811 Fee,Finance
+YES BANK SERVICE CHARGE,Finance
+IndusInd Privilege Fee,Finance
+CREDIT CARD ANNUAL FEE,Finance
+Education Loan EMI,Finance
+EDUCATION LOAN PAYMENT,Finance
+Two Wheeler Loan EMI,Finance
+TWO WHEELER LOAN EMI,Finance
+HDFC Life Term Plan,Finance
+MAX LIFE TERM INSURANCE,Finance
+ICICI Pru Life Insurance,Finance
+ICICI PRU INSURANCE PAYMENT,Finance
+Bajaj Health Insurance,Finance
+BAJAJ LIFE INSURANCE,Finance
+Star Senior Health Plan,Finance
+NEW INDIA MEDICLAIM,Finance
+NEFT Processing Fee,Finance
+RTGS Charges,Finance
+RTGS FEE PAYMENT,Finance
+SIP Auto Debit,Finance
+ELSS Investment,Finance
+ELSS PAYMENT TXN,Finance
+PPF Online,Finance
+NPS Tier1 Contribution,Finance
+NPS TIER2 PAYMENT,Finance
